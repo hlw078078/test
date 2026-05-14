@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Windows
+Desktop/gh_install.msi
+Desktop/github_ssh_key.txt
+
+# IDE
+.vscode/
+.idea/
+
+# Claude
+.claude/
+
+# TDX data (too large)
+*.day
+*.blk
